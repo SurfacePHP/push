@@ -5,6 +5,10 @@
 <p align="center"><strong>Check for a push provider and handle remote notification events.</strong></p>
 
 <p align="center">
+  <a href="https://packagist.org/packages/surfacephp/push"><img alt="Packagist downloads" src="https://img.shields.io/packagist/dt/surfacephp/push?style=flat-square&amp;logo=packagist"></a>
+</p>
+
+<p align="center">
   <a href="#installation">Installation</a> ·
   <a href="#usage">Usage</a> ·
   <a href="src/Push.php">PHP API</a> ·
