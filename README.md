@@ -9,7 +9,8 @@
   <a href="#usage">Usage</a> ·
   <a href="src/Push.php">PHP API</a> ·
   <a href="https://github.com/SurfacePHP/surface/blob/main/docs/plugins.md">Plugin guide</a> ·
-  <a href="LICENSE">MIT</a>
+  <a href="LICENSE">MIT</a> ·
+  <a href="#sponsors">Sponsors</a>
 </p>
 
 ## Installation
@@ -42,3 +43,7 @@ Delivery requires a configured platform push provider and signing entitlements. 
 Asynchronous calls return a request ID. The callback receives the result and a nullable error string.
 
 </details>
+
+## Sponsors
+
+**Fully funded by [Layeron](https://layeron.dev).** · [Open Collective](https://opencollective.com/surfacephp) · [Become a sponsor](https://github.com/SurfacePHP/surface#sponsors)
