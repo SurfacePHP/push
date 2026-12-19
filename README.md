@@ -19,6 +19,15 @@
 
 ## Installation
 
+Desktop SDK `feat/platform-bridges`: configure an HTTPS ntfy host (e.g.
+`SURFACE_NTFY_SERVER=https://push.example.org`), `SURFACE_NTFY_TOPIC` and
+optionally a read-only `SURFACE_NTFY_TOKEN` at runtime. Use a private topic
+per installation with server access controls. Register after consent. The
+returned token is the topic, not the secret. `nextEvent` receives the ntfy
+JSON as payload. This subscription reconnects while the process runs;
+it does not wake a closed app, show banners or forward notification taps.
+Do not log the token or payload.
+
 ```sh
 composer require surfacephp/push
 ```
